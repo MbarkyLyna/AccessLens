@@ -1,0 +1,11 @@
+:root{color-scheme:light dark;--ink:light-dark(#142b33,#e4eef0);--bg:light-dark(#f3f7f7,#0f1d22);--line:light-dark(#c5d6d9,#2b464f);--accent:light-dark(#0b6e75,#62c6cc)}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif}
+main{max-width:1100px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;border-bottom:3px solid var(--accent)}
+.columns{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));gap:32px}
+section{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:6px;border-bottom:1px solid var(--line)}
+button,select,input{font:inherit;margin:4px;padding:4px 10px}
+button:enabled{cursor:pointer}
+[role=alert]{color:light-dark(#a32020,#ff9b9b)}
